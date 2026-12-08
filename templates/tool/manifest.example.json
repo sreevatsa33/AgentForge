@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1",
+  "id": "example.word_counter",
+  "name": "Word Counter",
+  "version": "0.1.0",
+  "domain": "AutoForge",
+  "description": "Counts words and characters in supplied text without network or filesystem access.",
+  "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "text"
+    ],
+    "properties": {
+      "text": {
+        "type": "string",
+        "maxLength": 100000
+      }
+    }
+  },
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "word_count",
+      "character_count"
+    ],
+    "properties": {
+      "word_count": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "character_count": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "preconditions": [],
+  "permissions": [
+    "none"
+  ],
+  "side_effects": [],
+  "network": {
+    "required": false,
+    "hosts": [],
+    "sends_user_data": false
+  },
+  "execution": {
+    "timeout_seconds": 2,
+    "memory_mb": 64,
+    "estimated_latency_ms": 1,
+    "estimated_cost_usd": 0
+  },
+  "examples": [
+    {
+      "input": {
+        "text": "AgentForge is composable."
+      },
+      "output": {
+        "word_count": 3,
+        "character_count": 25
+      }
+    }
+  ],
+  "maintainer": "community"
+}
