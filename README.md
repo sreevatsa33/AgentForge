@@ -84,7 +84,7 @@ AgentForge/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/AgentForge.git
+git clone https://github.com/sreevatsa33/AgentForge.git
 cd AgentForge
 ```
 
